@@ -2,7 +2,7 @@ module github.com/cfindlayisme/wmb
 
 go 1.25.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	bou.ke/monkey v1.0.2
